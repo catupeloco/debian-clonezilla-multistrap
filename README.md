@@ -147,19 +147,19 @@ wget -qO- vicentech.com.ar/laptop | bash
   
   <img title="Selections"           src="images/Automatic/animation.gif">
 
-- ***Installation Screen tty2 :*** . Selections and Debug
+- ***Installation Screen tty2 :*** Selections and Debug
   
   <img title="Downloads"           src="images/Debug_tty.png">
 
-- ***Installation Screen tty3 :*** . Downloads
+- ***Installation Screen tty3 :*** Downloads
   
   <img title="Downloads"           src="images/Downloads/animation.gif">
+- ***Installation Screen tty4 :*** Standard output log
+- ***Installation Screen tty5 :*** Standard error log
+- ***Installation Screen tty6 :*** top (It doesn't work yet)
 
-- ***Installation Screen tty4 :*** . Standard output log
 
-- ***Installation Screen tty5 :*** . Standard error log
 
-- ***Installation Screen tty6 :*** . top (It doesn't work yet)
 
 - ***Clean disk first run :*** 
   On the first run, the disk will be cleaned according to the following logic: 

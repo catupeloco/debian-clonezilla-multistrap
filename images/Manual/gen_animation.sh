@@ -1,5 +1,5 @@
 #!/bin/bash
-DELAY=130
+DELAY=230
 if ! dpkg -l imagemagick > /dev/null 2>&1 ; then
 	echo Installing package
 	sudo apt install imagemagick
