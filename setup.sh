@@ -1,5 +1,5 @@
 #!/bin/bash
-SCRIPT_DATE=20261212-1224
+SCRIPT_DATE=20261212-1826
 set -e # Exit on error
 LOG=/tmp/laptop.log
 ERR=/tmp/laptop.err
@@ -193,7 +193,7 @@ at-spi2-core xinput gawk inotify-tools \
 ${FONTS_PACKAGES_AND_THEMES}  \
 fonts-dejavu-core fonts-droid-fallback fonts-font-awesome fonts-lato fonts-liberation2 fonts-mathjax fonts-noto-mono fonts-opensymbol fonts-quicksand \
 fonts-symbola fonts-urw-base35 gsfonts arc-theme \
-task-xfce-desktop task-ssh-server ssh-askpass task-laptop qterminal \
+task-xfce-desktop task-ssh-server ssh-askpass task-laptop qterminal papirus-icon-theme \
 ${COMMANDLINE_TOOLS} \
 sudo vim wget curl dialog nano file less pciutils lshw usbutils bind9-dnsutils fdisk file git gh zenity build-essential ncdu \
 whiptail aria2 \
